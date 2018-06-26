@@ -4,6 +4,7 @@
 [해결책] 
 http://ttend.tistory.com/269
 
+http://www.cs.umd.edu/~nelson/classes/utilities/xforwarding.shtml
 
 [상세 설명: 추후 보강 예정]
 우분투는 X-Window라는 GUI시스템을 사용하는데 원격에서 화면(GUI)에 접근이 가능
