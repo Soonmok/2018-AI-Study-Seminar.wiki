@@ -6,7 +6,7 @@ http://ttend.tistory.com/269
 
 
 [상세 설명: 추후 보강 예정]
-우분투는 X-Window라는 GUI시스템을 사용하고, X-Window는 원격에서 해당 화면에 접근이 가능하도록 지원됨.
+우분투는 X-Window라는 GUI시스템을 사용하는데 원격에서 화면(GUI)에 접근이 가능
 
 서버에 X-Window Server를 설치와 약간의 환경 설정 및 권한 설정이 필요 
 
