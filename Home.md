@@ -11,8 +11,11 @@ Welcome to the 2018-AI-Study-Seminar wiki!
 [02. GPU 관련](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/02.-GPU-관련)
 - Multi GPU의 공용 사용에 대한 내용입니다. 
 
-[03. 리눅스 계정 생성 및 설정](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/03.-리눅스-계정-생성-및-설정)
+[03. 리눅스 계정 생성 및 Anaconda 설정](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/03.-리눅스-계정-생성-및-Anaconda-설정)
 - 리눅스 계정 생성과 Anaconda에서 PATH설정 관련 내용입니다.
+
+[04. Reverse ssh 설정](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/04.-reverse-ssh-설정)
+- 방화벽 뒤에 원격 컴퓨터에 접속하기 위한 방법
 
 [99. Tip 관련](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/99.-Tip-관련)
 - 각종 Tip을 적는 곳입니다.
