@@ -1,6 +1,6 @@
 Welcome to the 2018-AI-Study-Seminar wiki!
 
-여기는 자유롭게 정보를 공유하는 곳입니다. 자유롭게 정보를 Update해주세요~
+여기는 정보를 공유하는 곳입니다. 자유롭게 정보를 Update해주세요~
 
 [00.윈도우즈 설정 방법](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/00.-윈도우-환경-설정법)
 - Windows상에서 Python 설치 방법 등
