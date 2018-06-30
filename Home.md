@@ -19,6 +19,7 @@ Welcome to the 2018-AI-Study-Seminar wiki!
 
 [05. SSH 환경에서 TensorBoard 사용하기](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/05.--SSH-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-TensorBoard-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)  
  - SSH환경에서 TensorBoard를 사용하는 방법  
+
 [99. Tip 관련](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/99.-Tip-관련)
 - 각종 Tip을 적는 곳입니다.
 
