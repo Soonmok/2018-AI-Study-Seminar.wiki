@@ -17,7 +17,7 @@ Welcome to the 2018-AI-Study-Seminar wiki!
 [04. Reverse ssh 설정](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/04.-reverse-ssh-설정)
 - 방화벽 뒤에 원격 컴퓨터에 접속하기 위한 방법  
 
-[05. SSH 환경에서 TensorBoard 사용하기](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/05.--SSH-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-TensorBoard-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)  
+[05. SSH 환경에서 TensorBoard 사용하기](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/05.--SSH-환경에서-TensorBoard-사용하기)  
  - SSH환경에서 TensorBoard를 사용하는 방법  
 
 [99. Tip 관련](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/99.-Tip-관련)
