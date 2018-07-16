@@ -20,6 +20,9 @@ Welcome to the 2018-AI-Study-Seminar wiki!
 [05. SSH 환경에서 TensorBoard 사용하기](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/05.--SSH-환경에서-TensorBoard-사용하기)  
  - SSH환경에서 TensorBoard를 사용하는 방법  
 
+[06. 게임화면 Capture](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/06.-게임화면-Capture)
+ - Graphic Card에서 게임화면을 직접 획득하는 방법
+
 [99. Tip 관련](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/99.-Tip-관련)
 - 각종 Tip을 적는 곳입니다.
 
