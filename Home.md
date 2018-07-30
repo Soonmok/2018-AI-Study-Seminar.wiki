@@ -21,7 +21,9 @@ Welcome to the 2018-AI-Study-Seminar wiki!
  - SSH환경에서 TensorBoard를 사용하는 방법  
 
 [06. 게임화면 Capture](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/06.-게임화면-Capture)
- - Graphic Card에서 게임화면을 직접 획득하는 방법
+ - Graphic Card에서 게임화면을 직접 획득하는 방법  
+
+[07. VScode 에서 작업하기(X-window X, 수정 필요)](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/07.--[Window]-VScode-에서-SSH-연결-및-작업하기)  
 
 [99. Tip 관련](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/99.-Tip-관련)
 - 각종 Tip을 적는 곳입니다.
