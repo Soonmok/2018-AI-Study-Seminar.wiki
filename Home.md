@@ -23,7 +23,9 @@ Welcome to the 2018-AI-Study-Seminar wiki!
 [06. 게임화면 Capture](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/06.-게임화면-Capture)
  - Graphic Card에서 게임화면을 직접 획득하는 방법  
 
-[07. VScode 에서 작업하기(X-window X, 수정 필요)](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/07.--[Window]-VScode-에서-SSH-연결-및-작업하기)  
+[07. VScode 에서 작업하기(X-window X, 수정 필요)](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/07.-%5BWindow%5D-VScode-%EC%97%90%EC%84%9C-SSH-%EC%97%B0%EA%B2%B0-%EB%B0%8F-%EC%9E%91%EC%97%85%ED%95%98%EA%B8%B0)   
+ - VScode 에서 서버에 연결한 후 파일을 불러와 작업하는 방법 입니다.  
+ - 테스트가 충분치 않아서 오류가 생길 수 있습니다 ㅠㅠ  
 
 [99. Tip 관련](https://github.com/Soonmok/2018-AI-Study-Seminar/wiki/99.-Tip-관련)
 - 각종 Tip을 적는 곳입니다.
